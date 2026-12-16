@@ -34,7 +34,7 @@
     "mysql": "github:mysqljs/mysql",
     "nodemailer": "^4.7.0",
     "nodemon": "^1.18.6",
-    "socket.io": "^2.3.0"
+    "socket.io": "^4.8.4"
   },
   "devDependencies": {
     "eslint": "^5.9.0",
